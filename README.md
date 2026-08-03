@@ -10,8 +10,7 @@
 
 ![](https://img.shields.io/badge/讨厌-学习-yellow) 
 ![](https://img.shields.io/badge/性格-沉迷自己的世界-red) 
-![](https://img.shields.io/badge/技术栈-C/C++-red)  
-![](https://img.shields.io/badge/技术栈-JAVA-yellow) 
+![](https://img.shields.io/badge/真神-C/C++-red)  
 </div>
 
 ![头像](image/头像.jpg)
