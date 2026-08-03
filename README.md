@@ -2,9 +2,9 @@
 
 ![Zoe370-de][github-sub-title:img]
 
-[![知乎](https://img.shields.io/badge/知乎-知乎-blue)](https://www.zhihu.com/people/96-75-22-90-3)
-[![洛谷](https://img.shields.io/badge/洛谷-洛谷-green)](https://www.luogu.com.cn/user/1689433)
-[![CSDN](https://img.shields.io/badge/CSDN-CSDN-orange)](https://blog.csdn.net/2403_85788277?spm=1000.2115.3001.5343)
+[![知乎链接](https://img.shields.io/badge/知乎-知乎-blue)](https://www.zhihu.com/people/96-75-22-90-3)
+[![洛谷链接](https://img.shields.io/badge/洛谷-洛谷-green)](https://www.luogu.com.cn/user/1689433)
+[![CSDN链接](https://img.shields.io/badge/CSDN-CSDN-orange)](https://blog.csdn.net/2403_85788277?spm=1000.2115.3001.5343)
 
 <br>
 
